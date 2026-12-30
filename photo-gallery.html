@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vyapara Bhavan Photo Gallery</title>
+<style>
+body{font-family:Arial;background:#f4f3ed;padding:12px}
+h2{color:#174f40}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+figure{margin:0;background:white;padding:8px;border-radius:10px}
+img{width:100%;height:145px;object-fit:cover;border-radius:7px}
+figcaption{padding:8px;font-weight:bold}
+</style>
+</head>
+<body>
+<h2>ROOM PHOTOS</h2><div class="grid" id="rooms"></div>
+<h2>HALL PHOTOS</h2><div class="grid" id="halls"></div>
+<script>
+function show(id,prefix,count,folder){
+ let box=document.getElementById(id);
+ for(let i=1;i<=count;i++){
+ let n=String(i).padStart(2,'0');
+ box.innerHTML+=`<figure><img src="assets/${folder}/${prefix}-${n}.jpg"><figcaption>${prefix}-${n}.jpg</figcaption></figure>`;
+ }
+}
+show('rooms','guest-room',15,'rooms');
+show('halls','hall-photo',11,'halls');
+</script>
+</body>
+</html>

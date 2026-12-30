@@ -1,0 +1,18 @@
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.zip
+.DS_Store
+
+# Backup files
+*.backup
+*.before-*
+*.bak
+
+# Duplicate nested project
+/vyapara-bhavan-booking-website/
+
+# Private and temporary files
+.env
+*.log

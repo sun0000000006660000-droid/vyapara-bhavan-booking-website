@@ -1,0 +1,1 @@
+Place the real venue photos in this folder using the filenames listed in README.txt.
